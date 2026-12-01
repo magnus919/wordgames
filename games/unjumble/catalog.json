@@ -108,8 +108,8 @@
     {
       "language": "en",
       "answer": "SUNSET",
-      "clue": "The sky’s evening show.",
-      "note": "The sky’s evening show.",
+      "clue": "The sky\u2019s evening show.",
+      "note": "The sky\u2019s evening show.",
       "accepted_answers": ["SUNSET"]
     },
     {
@@ -171,8 +171,8 @@
     {
       "language": "en",
       "answer": "STREAM",
-      "clue": "A river’s smaller relative.",
-      "note": "A river’s smaller relative.",
+      "clue": "A river\u2019s smaller relative.",
+      "note": "A river\u2019s smaller relative.",
       "accepted_answers": ["MASTER", "STREAM", "TAMERS"]
     },
     {
@@ -216,6 +216,566 @@
       "clue": "A curve that keeps going around.",
       "note": "A curve that keeps going around.",
       "accepted_answers": ["SPIRAL"]
+    },
+    {
+      "language": "en",
+      "answer": "ABSORB",
+      "clue": "To take in liquid the way a sponge does.",
+      "note": "To take in liquid the way a sponge does.",
+      "accepted_answers": ["ABSORB"]
+    },
+    {
+      "language": "en",
+      "answer": "ACROSS",
+      "clue": "From one side to the other.",
+      "note": "From one side to the other.",
+      "accepted_answers": ["ACROSS"]
+    },
+    {
+      "language": "en",
+      "answer": "ACTUAL",
+      "clue": "Existing in reality rather than being imagined.",
+      "note": "Existing in reality rather than being imagined.",
+      "accepted_answers": ["ACTUAL"]
+    },
+    {
+      "language": "en",
+      "answer": "ADMIRE",
+      "clue": "To regard someone or something with respect or delight.",
+      "note": "To regard someone or something with respect or delight.",
+      "accepted_answers": ["ADMIRE"]
+    },
+    {
+      "language": "en",
+      "answer": "ADVICE",
+      "clue": "A suggestion about what someone should do.",
+      "note": "A suggestion about what someone should do.",
+      "accepted_answers": ["ADVICE"]
+    },
+    {
+      "language": "en",
+      "answer": "ALMOND",
+      "clue": "The edible kernel often ground into marzipan.",
+      "note": "The edible kernel often ground into marzipan.",
+      "accepted_answers": ["ALMOND", "DOLMAN"]
+    },
+    {
+      "language": "en",
+      "answer": "ALPINE",
+      "clue": "Relating to high mountains, especially terrain above the trees.",
+      "note": "Relating to high mountains, especially terrain above the trees.",
+      "accepted_answers": ["ALPINE", "PINEAL"]
+    },
+    {
+      "language": "en",
+      "answer": "ANIMAL",
+      "clue": "A living creature such as a bird, fish, or mammal.",
+      "note": "A living creature such as a bird, fish, or mammal.",
+      "accepted_answers": ["ANIMAL", "LAMINA", "MANILA"]
+    },
+    {
+      "language": "en",
+      "answer": "ANTHEM",
+      "clue": "A song that represents a nation or a group.",
+      "note": "A song that represents a nation or a group.",
+      "accepted_answers": ["ANTHEM", "HETMAN"]
+    },
+    {
+      "language": "en",
+      "answer": "APPEAL",
+      "clue": "A request to reconsider a decision, especially in court.",
+      "note": "A request to reconsider a decision, especially in court.",
+      "accepted_answers": ["APPEAL"]
+    },
+    {
+      "language": "en",
+      "answer": "ARCADE",
+      "clue": "A place filled with coin-operated games.",
+      "note": "A place filled with coin-operated games.",
+      "accepted_answers": ["ARCADE"]
+    },
+    {
+      "language": "en",
+      "answer": "ARCHER",
+      "clue": "A person who shoots with a bow.",
+      "note": "A person who shoots with a bow.",
+      "accepted_answers": ["ARCHER"]
+    },
+    {
+      "language": "en",
+      "answer": "ARCTIC",
+      "clue": "The region surrounding the North Pole.",
+      "note": "The region surrounding the North Pole.",
+      "accepted_answers": ["ARCTIC"]
+    },
+    {
+      "language": "en",
+      "answer": "ARTIST",
+      "clue": "Someone who creates works such as drawings or sculptures.",
+      "note": "Someone who creates works such as drawings or sculptures.",
+      "accepted_answers": ["ARTIST", "STRAIT", "TRAITS"]
+    },
+    {
+      "language": "en",
+      "answer": "ASTRAY",
+      "clue": "Off the intended path or away from the right direction.",
+      "note": "Off the intended path or away from the right direction.",
+      "accepted_answers": ["ASTRAY"]
+    },
+    {
+      "language": "en",
+      "answer": "AUBURN",
+      "clue": "A reddish-brown shade often used to describe hair.",
+      "note": "A reddish-brown shade often used to describe hair.",
+      "accepted_answers": ["AUBURN"]
+    },
+    {
+      "language": "en",
+      "answer": "AUGUST",
+      "clue": "The month that follows July.",
+      "note": "The month that follows July.",
+      "accepted_answers": ["AUGUST"]
+    },
+    {
+      "language": "en",
+      "answer": "AUTUMN",
+      "clue": "The season between summer and winter.",
+      "note": "The season between summer and winter.",
+      "accepted_answers": ["AUTUMN"]
+    },
+    {
+      "language": "en",
+      "answer": "AVENUE",
+      "clue": "A broad street, sometimes lined with trees.",
+      "note": "A broad street, sometimes lined with trees.",
+      "accepted_answers": ["AVENUE"]
+    },
+    {
+      "language": "en",
+      "answer": "BAKERY",
+      "clue": "A shop where bread and pastries are made or sold.",
+      "note": "A shop where bread and pastries are made or sold.",
+      "accepted_answers": ["BAKERY"]
+    },
+    {
+      "language": "en",
+      "answer": "BALLET",
+      "clue": "A style of dance associated with pointe shoes and tutus.",
+      "note": "A style of dance associated with pointe shoes and tutus.",
+      "accepted_answers": ["BALLET"]
+    },
+    {
+      "language": "en",
+      "answer": "BAMBOO",
+      "clue": "A tall woody grass with hollow, jointed stems.",
+      "note": "A tall woody grass with hollow, jointed stems.",
+      "accepted_answers": ["BAMBOO"]
+    },
+    {
+      "language": "en",
+      "answer": "BANANA",
+      "clue": "A soft fruit with a curved yellow peel.",
+      "note": "A soft fruit with a curved yellow peel.",
+      "accepted_answers": ["BANANA"]
+    },
+    {
+      "language": "en",
+      "answer": "BARLEY",
+      "clue": "The cereal grain often used in malt and soup.",
+      "note": "The cereal grain often used in malt and soup.",
+      "accepted_answers": ["BARLEY", "BARELY", "BLEARY"]
+    },
+    {
+      "language": "en",
+      "answer": "BARREL",
+      "clue": "A round-sided container traditionally made with wooden staves.",
+      "note": "A round-sided container traditionally made with wooden staves.",
+      "accepted_answers": ["BARREL"]
+    },
+    {
+      "language": "en",
+      "answer": "BEACON",
+      "clue": "A signal light that guides travelers or warns them.",
+      "note": "A signal light that guides travelers or warns them.",
+      "accepted_answers": ["BEACON"]
+    },
+    {
+      "language": "en",
+      "answer": "BEAVER",
+      "clue": "A large rodent that builds dams.",
+      "note": "A large rodent that builds dams.",
+      "accepted_answers": ["BEAVER"]
+    },
+    {
+      "language": "en",
+      "answer": "BEHIND",
+      "clue": "At the back of something, rather than in front.",
+      "note": "At the back of something, rather than in front.",
+      "accepted_answers": ["BEHIND"]
+    },
+    {
+      "language": "en",
+      "answer": "BELONG",
+      "clue": "To be a fitting or accepted part of a group.",
+      "note": "To be a fitting or accepted part of a group.",
+      "accepted_answers": ["BELONG"]
+    },
+    {
+      "language": "en",
+      "answer": "BLAZER",
+      "clue": "A tailored jacket often worn with trousers that do not match.",
+      "note": "A tailored jacket often worn with trousers that do not match.",
+      "accepted_answers": ["BLAZER"]
+    },
+    {
+      "language": "en",
+      "answer": "BLONDE",
+      "clue": "Pale golden in color, especially when describing hair.",
+      "note": "Pale golden in color, especially when describing hair.",
+      "accepted_answers": ["BLONDE"]
+    },
+    {
+      "language": "en",
+      "answer": "BONSAI",
+      "clue": "The art of keeping a tree miniature in a container.",
+      "note": "The art of keeping a tree miniature in a container.",
+      "accepted_answers": ["BONSAI"]
+    },
+    {
+      "language": "en",
+      "answer": "BORDER",
+      "clue": "The dividing line between two countries or areas.",
+      "note": "The dividing line between two countries or areas.",
+      "accepted_answers": ["BORDER"]
+    },
+    {
+      "language": "en",
+      "answer": "BORROW",
+      "clue": "To take something temporarily with the intention of returning it.",
+      "note": "To take something temporarily with the intention of returning it.",
+      "accepted_answers": ["BORROW"]
+    },
+    {
+      "language": "en",
+      "answer": "BOTTLE",
+      "clue": "A narrow-necked container used for liquids.",
+      "note": "A narrow-necked container used for liquids.",
+      "accepted_answers": ["BOTTLE"]
+    },
+    {
+      "language": "en",
+      "answer": "BOUNCE",
+      "clue": "To spring back after striking a surface.",
+      "note": "To spring back after striking a surface.",
+      "accepted_answers": ["BOUNCE"]
+    },
+    {
+      "language": "en",
+      "answer": "BRANCH",
+      "clue": "A woody part growing out from a tree trunk.",
+      "note": "A woody part growing out from a tree trunk.",
+      "accepted_answers": ["BRANCH"]
+    },
+    {
+      "language": "en",
+      "answer": "BREEZE",
+      "clue": "A gentle movement of air.",
+      "note": "A gentle movement of air.",
+      "accepted_answers": ["BREEZE"]
+    },
+    {
+      "language": "en",
+      "answer": "BRONZE",
+      "clue": "A copper alloy traditionally made by adding tin.",
+      "note": "A copper alloy traditionally made by adding tin.",
+      "accepted_answers": ["BRONZE"]
+    },
+    {
+      "language": "en",
+      "answer": "BROOCH",
+      "clue": "An ornamental pin fastened to clothing.",
+      "note": "An ornamental pin fastened to clothing.",
+      "accepted_answers": ["BROOCH"]
+    },
+    {
+      "language": "en",
+      "answer": "BUBBLE",
+      "clue": "A small pocket of gas enclosed by a liquid film.",
+      "note": "A small pocket of gas enclosed by a liquid film.",
+      "accepted_answers": ["BUBBLE"]
+    },
+    {
+      "language": "en",
+      "answer": "BUCKET",
+      "clue": "A handled container used to carry water or sand.",
+      "note": "A handled container used to carry water or sand.",
+      "accepted_answers": ["BUCKET"]
+    },
+    {
+      "language": "en",
+      "answer": "BUNDLE",
+      "clue": "A group of things wrapped or tied together.",
+      "note": "A group of things wrapped or tied together.",
+      "accepted_answers": ["BUNDLE"]
+    },
+    {
+      "language": "en",
+      "answer": "BUREAU",
+      "clue": "An agency, office, or chest of drawers.",
+      "note": "An agency, office, or chest of drawers.",
+      "accepted_answers": ["BUREAU"]
+    },
+    {
+      "language": "en",
+      "answer": "BUTTER",
+      "clue": "A spread made by churning cream.",
+      "note": "A spread made by churning cream.",
+      "accepted_answers": ["BUTTER"]
+    },
+    {
+      "language": "en",
+      "answer": "CACTUS",
+      "clue": "A plant adapted to dry places, often covered in spines.",
+      "note": "A plant adapted to dry places, often covered in spines.",
+      "accepted_answers": ["CACTUS"]
+    },
+    {
+      "language": "en",
+      "answer": "CAMERA",
+      "clue": "A device used to take photographs.",
+      "note": "A device used to take photographs.",
+      "accepted_answers": ["CAMERA"]
+    },
+    {
+      "language": "en",
+      "answer": "CAMPER",
+      "clue": "A person staying outdoors in a tent or similar shelter.",
+      "note": "A person staying outdoors in a tent or similar shelter.",
+      "accepted_answers": ["CAMPER"]
+    },
+    {
+      "language": "en",
+      "answer": "CANOPY",
+      "clue": "An overhead covering, such as the upper layer of a forest.",
+      "note": "An overhead covering, such as the upper layer of a forest.",
+      "accepted_answers": ["CANOPY"]
+    },
+    {
+      "language": "en",
+      "answer": "CANVAS",
+      "clue": "A sturdy cloth used for sails or as a painting surface.",
+      "note": "A sturdy cloth used for sails or as a painting surface.",
+      "accepted_answers": ["CANVAS"]
+    },
+    {
+      "language": "en",
+      "answer": "CARPET",
+      "clue": "A thick floor covering woven or tufted from fibers.",
+      "note": "A thick floor covering woven or tufted from fibers.",
+      "accepted_answers": ["CARPET"]
+    },
+    {
+      "language": "en",
+      "answer": "CARROT",
+      "clue": "An edible root often orange and crunchy.",
+      "note": "An edible root often orange and crunchy.",
+      "accepted_answers": ["CARROT", "TROCAR"]
+    },
+    {
+      "language": "en",
+      "answer": "CARTON",
+      "clue": "A paperboard container used for milk or eggs.",
+      "note": "A paperboard container used for milk or eggs.",
+      "accepted_answers": ["CARTON", "CANTOR", "CONTRA"]
+    },
+    {
+      "language": "en",
+      "answer": "CASHEW",
+      "clue": "A curved edible kernel that grows under a tropical fruit.",
+      "note": "A curved edible kernel that grows under a tropical fruit.",
+      "accepted_answers": ["CASHEW"]
+    },
+    {
+      "language": "en",
+      "answer": "CAVERN",
+      "clue": "A large natural chamber underground.",
+      "note": "A large natural chamber underground.",
+      "accepted_answers": ["CAVERN", "CARVEN", "CRAVEN"]
+    },
+    {
+      "language": "en",
+      "answer": "CELLAR",
+      "clue": "A room below ground often used for cool storage.",
+      "note": "A room below ground often used for cool storage.",
+      "accepted_answers": ["CELLAR", "RECALL", "CALLER"]
+    },
+    {
+      "language": "en",
+      "answer": "CEMENT",
+      "clue": "A powder that binds sand and gravel in concrete.",
+      "note": "A powder that binds sand and gravel in concrete.",
+      "accepted_answers": ["CEMENT"]
+    },
+    {
+      "language": "en",
+      "answer": "CEREAL",
+      "clue": "A grain crop, or a breakfast food often served with milk.",
+      "note": "A grain crop, or a breakfast food often served with milk.",
+      "accepted_answers": ["CEREAL"]
+    },
+    {
+      "language": "en",
+      "answer": "CHAPEL",
+      "clue": "A small place of worship.",
+      "note": "A small place of worship.",
+      "accepted_answers": ["CHAPEL", "PLEACH"]
+    },
+    {
+      "language": "en",
+      "answer": "CHEESE",
+      "clue": "A food made from milk curds.",
+      "note": "A food made from milk curds.",
+      "accepted_answers": ["CHEESE"]
+    },
+    {
+      "language": "en",
+      "answer": "CHISEL",
+      "clue": "An edged tool used to carve wood or stone.",
+      "note": "An edged tool used to carve wood or stone.",
+      "accepted_answers": ["CHISEL", "CHILES"]
+    },
+    {
+      "language": "en",
+      "answer": "CHORUS",
+      "clue": "The part of a song that keeps returning between verses.",
+      "note": "The part of a song that keeps returning between verses.",
+      "accepted_answers": ["CHORUS"]
+    },
+    {
+      "language": "en",
+      "answer": "CIRCLE",
+      "clue": "A round shape whose edge stays equally far from its center.",
+      "note": "A round shape whose edge stays equally far from its center.",
+      "accepted_answers": ["CIRCLE", "CLERIC"]
+    },
+    {
+      "language": "en",
+      "answer": "CIRCUS",
+      "clue": "A show often featuring acrobats and comic performers.",
+      "note": "A show often featuring acrobats and comic performers.",
+      "accepted_answers": ["CIRCUS"]
+    },
+    {
+      "language": "en",
+      "answer": "COBALT",
+      "clue": "A metal whose compounds can give glass a deep blue color.",
+      "note": "A metal whose compounds can give glass a deep blue color.",
+      "accepted_answers": ["COBALT"]
+    },
+    {
+      "language": "en",
+      "answer": "COCOON",
+      "clue": "A protective silk case spun by some insect larvae.",
+      "note": "A protective silk case spun by some insect larvae.",
+      "accepted_answers": ["COCOON"]
+    },
+    {
+      "language": "en",
+      "answer": "COFFEE",
+      "clue": "A drink brewed from roasted and ground beans.",
+      "note": "A drink brewed from roasted and ground beans.",
+      "accepted_answers": ["COFFEE"]
+    },
+    {
+      "language": "en",
+      "answer": "COFFIN",
+      "clue": "A box in which a dead person is buried.",
+      "note": "A box in which a dead person is buried.",
+      "accepted_answers": ["COFFIN"]
+    },
+    {
+      "language": "en",
+      "answer": "COLUMN",
+      "clue": "An upright support or a vertical arrangement of entries.",
+      "note": "An upright support or a vertical arrangement of entries.",
+      "accepted_answers": ["COLUMN"]
+    },
+    {
+      "language": "en",
+      "answer": "COMEDY",
+      "clue": "A story or performance intended to make people laugh.",
+      "note": "A story or performance intended to make people laugh.",
+      "accepted_answers": ["COMEDY"]
+    },
+    {
+      "language": "en",
+      "answer": "COPPER",
+      "clue": "A reddish metal commonly used in electrical wiring.",
+      "note": "A reddish metal commonly used in electrical wiring.",
+      "accepted_answers": ["COPPER"]
+    },
+    {
+      "language": "en",
+      "answer": "CORNER",
+      "clue": "The place where two edges or walls meet.",
+      "note": "The place where two edges or walls meet.",
+      "accepted_answers": ["CORNER"]
+    },
+    {
+      "language": "en",
+      "answer": "COTTON",
+      "clue": "A soft plant fiber spun to make fabric.",
+      "note": "A soft plant fiber spun to make fabric.",
+      "accepted_answers": ["COTTON"]
+    },
+    {
+      "language": "en",
+      "answer": "COUGAR",
+      "clue": "A large American cat also called a mountain lion.",
+      "note": "A large American cat also called a mountain lion.",
+      "accepted_answers": ["COUGAR"]
+    },
+    {
+      "language": "en",
+      "answer": "COWBOY",
+      "clue": "A ranch worker who tends cattle, traditionally on horseback.",
+      "note": "A ranch worker who tends cattle, traditionally on horseback.",
+      "accepted_answers": ["COWBOY"]
+    },
+    {
+      "language": "en",
+      "answer": "CRADLE",
+      "clue": "A small bed that can rock a baby.",
+      "note": "A small bed that can rock a baby.",
+      "accepted_answers": ["CRADLE"]
+    },
+    {
+      "language": "en",
+      "answer": "CRAYON",
+      "clue": "A colored wax stick used for drawing.",
+      "note": "A colored wax stick used for drawing.",
+      "accepted_answers": ["CRAYON"]
+    },
+    {
+      "language": "en",
+      "answer": "CREDIT",
+      "clue": "Recognition given to someone for their work or contribution.",
+      "note": "Recognition given to someone for their work or contribution.",
+      "accepted_answers": ["CREDIT", "DIRECT"]
+    },
+    {
+      "language": "en",
+      "answer": "CRUISE",
+      "clue": "A pleasure trip by ship, often with several stops.",
+      "note": "A pleasure trip by ship, often with several stops.",
+      "accepted_answers": ["CRUISE"]
+    },
+    {
+      "language": "en",
+      "answer": "CUCKOO",
+      "clue": "A bird named for its familiar two-note call.",
+      "note": "A bird named for its familiar two-note call.",
+      "accepted_answers": ["CUCKOO"]
     }
   ],
   "lexicons": {
@@ -250,7 +810,87 @@
       "MUSEUM",
       "TRAVEL",
       "WAFFLE",
-      "SPIRAL"
+      "SPIRAL",
+      "ABSORB",
+      "ACROSS",
+      "ACTUAL",
+      "ADMIRE",
+      "ADVICE",
+      "ALMOND",
+      "ALPINE",
+      "ANIMAL",
+      "ANTHEM",
+      "APPEAL",
+      "ARCADE",
+      "ARCHER",
+      "ARCTIC",
+      "ARTIST",
+      "ASTRAY",
+      "AUBURN",
+      "AUGUST",
+      "AUTUMN",
+      "AVENUE",
+      "BAKERY",
+      "BALLET",
+      "BAMBOO",
+      "BANANA",
+      "BARLEY",
+      "BARREL",
+      "BEACON",
+      "BEAVER",
+      "BEHIND",
+      "BELONG",
+      "BLAZER",
+      "BLONDE",
+      "BONSAI",
+      "BORDER",
+      "BORROW",
+      "BOTTLE",
+      "BOUNCE",
+      "BRANCH",
+      "BREEZE",
+      "BRONZE",
+      "BROOCH",
+      "BUBBLE",
+      "BUCKET",
+      "BUNDLE",
+      "BUREAU",
+      "BUTTER",
+      "CACTUS",
+      "CAMERA",
+      "CAMPER",
+      "CANOPY",
+      "CANVAS",
+      "CARPET",
+      "CARROT",
+      "CARTON",
+      "CASHEW",
+      "CAVERN",
+      "CELLAR",
+      "CEMENT",
+      "CEREAL",
+      "CHAPEL",
+      "CHEESE",
+      "CHISEL",
+      "CHORUS",
+      "CIRCLE",
+      "CIRCUS",
+      "COBALT",
+      "COCOON",
+      "COFFEE",
+      "COFFIN",
+      "COLUMN",
+      "COMEDY",
+      "COPPER",
+      "CORNER",
+      "COTTON",
+      "COUGAR",
+      "COWBOY",
+      "CRADLE",
+      "CRAYON",
+      "CREDIT",
+      "CRUISE",
+      "CUCKOO"
     ],
     "guesses": [
       "ANCHOR",
@@ -297,7 +937,107 @@
       "TRAVEL",
       "VELVET",
       "WAFFLE",
-      "WINTER"
+      "WINTER",
+      "ABSORB",
+      "ACROSS",
+      "ACTUAL",
+      "ADMIRE",
+      "ADVICE",
+      "ALMOND",
+      "ALPINE",
+      "ANIMAL",
+      "ANTHEM",
+      "APPEAL",
+      "ARCADE",
+      "ARCHER",
+      "ARCTIC",
+      "ARTIST",
+      "ASTRAY",
+      "AUBURN",
+      "AUGUST",
+      "AUTUMN",
+      "AVENUE",
+      "BAKERY",
+      "BALLET",
+      "BAMBOO",
+      "BANANA",
+      "BARLEY",
+      "BARREL",
+      "BEACON",
+      "BEAVER",
+      "BEHIND",
+      "BELONG",
+      "BLAZER",
+      "BLONDE",
+      "BONSAI",
+      "BORDER",
+      "BORROW",
+      "BOTTLE",
+      "BOUNCE",
+      "BRANCH",
+      "BREEZE",
+      "BRONZE",
+      "BROOCH",
+      "BUBBLE",
+      "BUCKET",
+      "BUNDLE",
+      "BUREAU",
+      "BUTTER",
+      "CACTUS",
+      "CAMERA",
+      "CAMPER",
+      "CANOPY",
+      "CANVAS",
+      "CARPET",
+      "CARROT",
+      "CARTON",
+      "CARVEN",
+      "CASHEW",
+      "CAVERN",
+      "CELLAR",
+      "CEMENT",
+      "CEREAL",
+      "CHAPEL",
+      "CHEESE",
+      "CHILES",
+      "CHISEL",
+      "CHORUS",
+      "CIRCLE",
+      "CIRCUS",
+      "CLERIC",
+      "COBALT",
+      "COCOON",
+      "COFFEE",
+      "COFFIN",
+      "COLUMN",
+      "COMEDY",
+      "COPPER",
+      "CORNER",
+      "COTTON",
+      "COUGAR",
+      "COWBOY",
+      "CRADLE",
+      "CRAYON",
+      "CREDIT",
+      "CRUISE",
+      "CUCKOO",
+      "DIRECT",
+      "LAMINA",
+      "PINEAL",
+      "RECALL",
+      "STRAIT",
+      "TRAITS",
+      "BARELY",
+      "BLEARY",
+      "CALLER",
+      "CANTOR",
+      "CONTRA",
+      "CRAVEN",
+      "DOLMAN",
+      "HETMAN",
+      "MANILA",
+      "PLEACH",
+      "TROCAR"
     ]
   }
 }

@@ -76,6 +76,14 @@ impl Model {
         serde_json::from_str(content).map_err(|_| ModelFailure::Rejected("proposal_json"))
     }
 }
+fn eligible_fixture<'a>(module: &'a GameModule, used: &[String]) -> Option<&'a Value> {
+    module.catalog.fixtures.iter().find(|fixture| {
+        module
+            .tokens(fixture)
+            .is_ok_and(|tokens| tokens.iter().all(|token| !used.contains(token)))
+    })
+}
+
 pub async fn replenish(
     store: &Store,
     registry: &Registry,
@@ -92,12 +100,7 @@ pub async fn replenish(
                 continue;
             }
             let used = store.used(game, date).await?;
-            let template = module.catalog.fixtures.iter().find(|f| {
-                module
-                    .tokens(f)
-                    .is_ok_and(|tokens| tokens.iter().all(|t| !used.contains(t)))
-            });
-            let Some(template) = template else {
+            let Some(template) = eligible_fixture(module, &used) else {
                 tracing::error!(%game,%date,"reviewed English catalog exhausted");
                 failures += 1;
                 break;
@@ -150,4 +153,52 @@ pub async fn replenish(
         bail!("buffer incomplete: {failures} dates or catalogs failed");
     }
     Ok(published)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::domain::{REUSE_DAYS, load_registry};
+    use std::path::Path;
+
+    #[test]
+    fn built_in_catalogs_can_refill_after_the_original_answers_are_used() {
+        let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../games");
+        let registry = load_registry(&root).unwrap();
+        let start = NaiveDate::from_ymd_opt(2026, 11, 5).unwrap();
+
+        for id in ["fivefold", "unjumble"] {
+            let module = &registry[id];
+            // Refill may see the preceding 90 editions plus up to 13 future
+            // editions already in the buffer, when filling a hole.
+            assert!(
+                module.catalog.fixtures.len() >= (REUSE_DAYS + BUFFER_DAYS) as usize,
+                "{id} needs enough distinct reviewed answers for the reuse window and buffer"
+            );
+
+            let mut editions = Vec::new();
+            for (index, fixture) in module.catalog.fixtures.iter().take(31).enumerate() {
+                editions.push((
+                    start + Duration::days(index as i64),
+                    module.tokens(fixture).unwrap(),
+                ));
+            }
+            // Use the production chooser and the store's inclusive reuse window.
+            // Run through the original exhaustion point and two full windows.
+            for offset in 31..(2 * REUSE_DAYS + BUFFER_DAYS) {
+                let date = start + Duration::days(offset);
+                let used: Vec<_> = editions
+                    .iter()
+                    .filter(|(published_date, _)| {
+                        (*published_date - date).num_days().abs() <= REUSE_DAYS
+                    })
+                    .flat_map(|(_, tokens)| tokens.iter().cloned())
+                    .collect();
+                let fixture = eligible_fixture(module, &used)
+                    .unwrap_or_else(|| panic!("{id} ran out of eligible fixtures on {date}"));
+                assert!(module.scheduled(date, fixture.clone()).is_ok());
+                editions.push((date, module.tokens(fixture).unwrap()));
+            }
+        }
+    }
 }

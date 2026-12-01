@@ -351,3 +351,67 @@ fn installer_discovers_third_package_and_refuses_overwrite() {
     assert!(!run().status.success());
     std::fs::remove_dir_all(temp).unwrap();
 }
+
+#[tokio::test]
+#[ignore = "requires disposable PostgreSQL"]
+async fn worker_refills_both_games_after_all_original_answers_are_in_use() {
+    let (store, registry) = fixture().await;
+    let start = chrono::NaiveDate::from_ymd_opt(2026, 11, 5).unwrap();
+    for module in registry.values() {
+        for (offset, fixture) in module.catalog.fixtures.iter().take(31).enumerate() {
+            let puzzle = module
+                .scheduled(start + Duration::days(offset as i64), fixture.clone())
+                .unwrap();
+            assert!(store.publish(&puzzle, module, None).await.unwrap());
+        }
+    }
+
+    // The loopback model echoes the reviewed starting puzzle. This exercises
+    // the live worker contract without a real provider or production data.
+    let app = Router::new().route(
+        "/chat",
+        post(|Json(req): Json<Value>| async move {
+            assert_eq!(req["response_format"]["type"], "json_object");
+            let prompt = req["messages"][1]["content"].as_str().unwrap();
+            let (_, after) = prompt.split_once("Starting puzzle: ").unwrap();
+            let (candidate, _) = after
+                .split_once(". You may change ONLY these JSON-pointer text fields:")
+                .unwrap();
+            Json(json!({"choices":[{"message":{"content":candidate}}]}))
+        }),
+    );
+    let listener = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+    let address = listener.local_addr().unwrap();
+    let task = tokio::spawn(async move { axum::serve(listener, app).await.unwrap() });
+    let model = Model::new(
+        format!("http://{address}/chat"),
+        "test_only".into(),
+        "catalog-regression".into(),
+    )
+    .unwrap();
+    let first_gap = start + Duration::days(31);
+    assert_eq!(
+        replenish(&store, &registry, &model, first_gap)
+            .await
+            .unwrap(),
+        28
+    );
+    for id in ["fivefold", "unjumble"] {
+        for offset in 0..14 {
+            assert!(
+                store
+                    .get(id, first_gap + Duration::days(offset))
+                    .await
+                    .unwrap()
+                    .is_some()
+            );
+        }
+    }
+    assert_eq!(
+        replenish(&store, &registry, &model, first_gap)
+            .await
+            .unwrap(),
+        0
+    );
+    task.abort();
+}

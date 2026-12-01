@@ -4,7 +4,7 @@ Fivefold accepts 12,578 five-letter English guesses from [`word-list` 4.1.0](htt
 
 Only lowercase ASCII words of exactly five letters are imported, then uppercased, deduplicated and sorted. The curated Fivefold answers are also included so every puzzle is solvable. This expansion includes STORK, HERON and EGRET and preserves all 781 previously accepted guesses. It is a broad word-game list, not an exhaustive guarantee that every English word or spelling is present.
 
-The guess dictionary is separate from the curated answer pool: accepting STORK as a guess does not make it a winning answer to a different bird puzzle. The 31 answers, clue fixtures, publication validation and Unjumble vocabulary are unchanged. Invalid or repeated guesses still consume no turn, and the module version stays at 1 to preserve saved progress.
+The guess dictionary is separate from the curated answer pool: accepting STORK as a guess does not make it a winning answer to a different bird puzzle. The reviewed answer pools are maintained separately for both games. Each built-in catalog must cover the 90-day non-reuse rule plus headroom for filling a gap inside the 14-day buffer. The worker can revise reviewed clues, but it cannot invent or approve new answer entries. Invalid or repeated Fivefold guesses still consume no turn, and the module version stays at 1 to preserve saved progress.
 
 ## Regenerate and verify
 
