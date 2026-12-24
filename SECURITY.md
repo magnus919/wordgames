@@ -1,5 +1,12 @@
 # Security policy
 
+> [!IMPORTANT]
+> **<ins>NO BUG BOUNTY. NO MONETARY REWARDS.</ins>**
+>
+> This project does not pay bounties, rewards, tips, gratuities, or other
+> compensation for security disclosures. We appreciate responsible disclosures
+> and can offer public recognition, if desired.
+
 Security fixes target the current `main` branch. No older release receives a
 separate support guarantee.
 
